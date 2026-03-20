@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <title>Teste Js</title>
+</head>
+<body>
+
+    <!--Código botão aumentar e diminuir caixa-->
+    <div class="container">
+        <button id="btn1">Animate height</button>
+        <button id="btn2">Reset height</button>
+
+        <div id="box-muda"></div>
+    </div>
+
+    <!--Código sumir e aparecer frase -->
+    <div class="container2">
+        <div id="box-muda2">
+            <p>Uma frase que some e aparece</p>
+        </div>
+
+    <button id="btn">Mostrar ou ocutar frase</button>
+    </div>
+
+
+
+
+
+
+
+    <!--Código script da frase-->
+    <script>
+        const button = document.getElementById("btn");
+        const box = document.getElementById("box-muda2");
+
+            button.addEventListener("click", function () {
+                box.classList.toggle("hidden");
+
+                setTimeout(() => {
+                    Alert("O efeito toggle acabou de acontecer");
+                }, 500);
+            })
+
+    </script>
+
+   
+
+     <!--Código script da caixa-->
+    <script>
+        document.getElementById("btn1").addEventListener("click", function (){
+            const box = document.getElementById("box-muda");
+            box.style.height = "300px";
+            box.style.width = "300px";
+        })
+
+        document.getElementById("btn2").addEventListener("click", function(){
+            const box = document.getElementById("box-muda");
+            box.style.height = "100px";
+            box.style.width = "100px";
+        })
+    </script>
+</body>
+</html>
